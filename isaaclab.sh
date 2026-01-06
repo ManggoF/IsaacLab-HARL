@@ -320,7 +320,7 @@ while [[ $# -gt 0 ]]; do
             # use default name if not provided
             if [ -z "$2" ]; then
                 echo "[INFO] Using default conda environment name: env_isaaclab"
-                conda_env_name="env_isaaclab"
+                conda_env_name="harl"
             else
                 echo "[INFO] Using conda environment name: $2"
                 conda_env_name=$2
